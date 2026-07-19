@@ -4,4 +4,4 @@ app = FastAPI(title='ZilERP')
 
 @app.get('/')
 async def root():
-    return {'status': 'operational'}
+    return {'status': 'operationalhaha'}
